@@ -1,0 +1,6 @@
+- type: stack
+  id: SilverRW
+  name: stack-silver-rw
+  icon: { sprite: _Horizon/Objects/Materials/SilverRW.rsi, state: small }
+  spawn: SilverRW1
+  maxCount: 10000

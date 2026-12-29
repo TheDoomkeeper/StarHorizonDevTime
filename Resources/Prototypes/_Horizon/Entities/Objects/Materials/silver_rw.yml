@@ -1,12 +1,12 @@
 - type: entity
   parent: BaseItem
-  id: MoonSilver
-  name: moon silver
+  id: SilverRW
+  name: SilverRW
   suffix: Full
   description: A rare precious metal, used mainly as trade currency and for decoration.
   components:
   - type: Stack
-    stackType: MoonSilver
+    stackType: SilverRW
     count: 10000
     baseLayer: base
     layerFunction: Threshold
@@ -17,20 +17,20 @@
   - type: StackLayerThreshold
     thresholds: [1000, 5000]
   - type: Sprite
-    sprite: _Horizon/Objects/Materials/moon_silver.rsi
+    sprite: _Horizon/Objects/Materials/SilverRW.rsi
     layers:
     - state: large
       map: ["base"]
   - type: Item
-    sprite: _Horizon/Objects/Materials/moon_silver.rsi
+    sprite: _Horizon/Objects/Materials/SilverRW.rsi
     size: Normal
   - type: Appearance
   - type: StackPrice
     price: 1 # per unit, RimWorld market value
 
 - type: entity
-  parent: MoonSilver
-  id: MoonSilver1
+  parent: SilverRW
+  id: SilverRW1
   suffix: Single
   components:
   - type: Stack
