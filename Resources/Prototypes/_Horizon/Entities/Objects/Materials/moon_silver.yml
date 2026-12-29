@@ -3,7 +3,7 @@
   id: MoonSilver
   name: moon silver
   suffix: Full
-  description: A heavy bar of pale metal.
+  description: A rare precious metal, used mainly as trade currency and for decoration.
   components:
   - type: Stack
     stackType: MoonSilver
@@ -25,6 +25,8 @@
     sprite: _Horizon/Objects/Materials/moon_silver.rsi
     size: Normal
   - type: Appearance
+  - type: StackPrice
+    price: 1 # per unit, RimWorld market value
 
 - type: entity
   parent: MoonSilver
