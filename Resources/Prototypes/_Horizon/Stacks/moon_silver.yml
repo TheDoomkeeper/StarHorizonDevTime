@@ -1,0 +1,6 @@
+- type: stack
+  id: MoonSilver
+  name: stack-moon-silver
+  icon: { sprite: _Horizon/Objects/Materials/moon_silver.rsi, state: small }
+  spawn: MoonSilver1
+  maxCount: 10000

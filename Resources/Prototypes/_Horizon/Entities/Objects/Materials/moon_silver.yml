@@ -1,0 +1,39 @@
+- type: entity
+  parent: BaseItem
+  id: MoonSilver
+  name: moon silver
+  suffix: Full
+  description: A heavy bar of pale metal.
+  components:
+  - type: Stack
+    stackType: MoonSilver
+    count: 10000
+    baseLayer: base
+    layerFunction: Threshold
+    layerStates:
+    - small   # 1-999
+    - medium  # 1000-4999
+    - large   # 5000-10000
+  - type: StackLayerThreshold
+    thresholds: [1000, 5000]
+  - type: Sprite
+    sprite: _Horizon/Objects/Materials/moon_silver.rsi
+    layers:
+    - state: large
+      map: ["base"]
+  - type: Item
+    sprite: _Horizon/Objects/Materials/moon_silver.rsi
+    size: Normal
+  - type: Appearance
+
+- type: entity
+  parent: MoonSilver
+  id: MoonSilver1
+  suffix: Single
+  components:
+  - type: Stack
+    count: 1
+  - type: Sprite
+    layers:
+    - state: small
+      map: ["base"]
