@@ -18,11 +18,12 @@
     thresholds: [1000, 5000]
   - type: Sprite
     sprite: _Horizon/Objects/Materials/SilverRW.rsi
+    scale: 0.5, 0.5 # 64x64 art drawn at one tile
     layers:
     - state: large
       map: ["base"]
   - type: Item
-    sprite: _Horizon/Objects/Materials/SilverRW.rsi
+    sprite: _Horizon/Objects/Materials/SilverRW_inhand.rsi
     size: Normal
   - type: Appearance
   - type: StackPrice
